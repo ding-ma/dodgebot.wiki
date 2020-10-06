@@ -4,12 +4,25 @@
 
 ``` 
 Game: {  
-    String[] teamOne,  //List of 5 champion names
-    String[] teamTwo,  //List of 5 champion names
+    Champion[] teamOne,  //List of 5 champion names
+    Champion[] teamTwo,  //List of 5 champion names
     Rank rank  //Rank the game is being played in
 }
 ```
+
 ```
+Enum Champion: {
+    aatrox, ahri, akali, alistar, amumu, anivia, annie, aphelios, ashe, aurelionSol, azir, bard, blitzcrank, brand, braum, caitlyn,
+    camille, cassiopeia, chogath, corki, darius, diana, drmundo, draven, ekko, elise, evelynn, ezreal, fiddlesticks, fiora, fizz, galio,
+    gangplank, garen, gnar, gragas, graves, hecarim, heimerdinger, illaoi, irelia, ivern, janna, jarvanIV, jax, jayce, jhin, jinx, 
+    kaisa, kalista, karma, karthusm, kassadin, katarina, kayle, kayn, kennen, khazix, kindred, kled, kogmaw, leblanc, leesin, leona,
+    lillia, lissandra, lucian, lulu, lux, malphite, malzahar, maokai, masteryi, missfortune, mordekaiser, morgana, nami, nasus, nautilus, 
+    neeko, nidalee, nocturne, nunu, olaf, orianna, ornn, pantheon, poppy, pyke, qiyana, quinn, rakan, rammus, reksai, renekton, rengar, 
+    riven, rumble, ryze, samira, sejuani, senna, sett, shaco, shen, shyvana, singed, sion, sivir, skarner, sona, soraka, swain, sylas, syndra, 
+    tahmkench, taliyah, talon, taric, teemo, thresh, tristana, trundle, tryndamere, twistedfate, twitch, udyr, urgot, varus, vayne, veigar, 
+velkoz, vi, viktor, vladimir, volibear, warwick, wukong, xayah, xerath ,xinzhao, yasuo, yone , yorick ,yuumi, zac, zed, ziggs, zilean, zoe, zyra
+```
+
 Enum Rank: {  
     Iron, Bronze, Silver, Gold, Platinum, Diamond, Challenger
 }
