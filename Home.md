@@ -1,5 +1,5 @@
 # League of Legends DodgeBot
-Hello and welcome to the DodgeBot wiki!
+Hello and welcome to the official DodgeBot wiki!
 
 Under the supervision of Professor Joseph Vybihal, students Petar Basta, Ding Ma, and Melissa Hawley at McGill University have started to create the League of Legends DodgeBot.
 
