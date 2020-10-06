@@ -1,8 +1,9 @@
+# League of Legends DodgeBot
 Hello and welcome to the DodgeBot wiki!
 
 Under the supervision of Professor Joseph Vybihal, students Petar Basta, Ding Ma, and Melissa Hawley at McGill University have started to create the League of Legends DodgeBot.
 
-# Background Information
+## Background Information
 League of Legends is a multiplayer online battle arena game (MOBA) with over 100 million active monthly
 players. In the game players enter a 5v5 battle with people around the globe racing to destroy the
 opposing team’s home base (“The Nexus”). With 150 currently playable characters (“Champions”)
@@ -11,7 +12,7 @@ well known that certain champions in League of Legends have strong synergy with 
 being strong even on their own. A frustration that many players have expressed is that some games feel
 seemingly over before they begin; the other team’s composition simply appears to be dominant.
 
-# Project Abstract
+## Project Abstract
 In a League of Legends game lobby, players can quit before it begins; they can do so even after seeing
 both teams’ selected champions. However, this will inflict a small penalty on their rank. Sometimes
 it feels beneficial to dodge the game and accept the small penalty instead of playing a game you know
