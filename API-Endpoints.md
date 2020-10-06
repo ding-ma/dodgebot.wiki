@@ -22,8 +22,8 @@ Enum Champion: {
     tahmkench, taliyah, talon, taric, teemo, thresh, tristana, trundle, tryndamere, twistedfate, twitch, udyr, urgot, varus, vayne, veigar, 
 velkoz, vi, viktor, vladimir, volibear, warwick, wukong, xayah, xerath ,xinzhao, yasuo, yone , yorick ,yuumi, zac, zed, ziggs, zilean, zoe, zyra
 }
-```
 
+```
 Enum Rank: {  
     Iron, Bronze, Silver, Gold, Platinum, Diamond, Challenger
 }
