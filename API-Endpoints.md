@@ -4,8 +4,13 @@
 
 ``` 
 Game: {  
-    String[] teamOne,  
-    String[] teamTwo,  
-    String rank  
+    String[] teamOne,  //List of 5 champion names
+    String[] teamTwo,  //List of 5 champion names
+    Rank rank  //Rank the game is being played in
+}
+```
+```
+Enum Rank: {  
+    Iron, Bronze, Silver, Gold, Platinum, Diamond, Challenger
 }
 ```
