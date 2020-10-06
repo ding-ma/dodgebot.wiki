@@ -4,8 +4,8 @@
 
 ``` 
 Game: {  
-    Champion[] teamOne,  //List of 5 champion names
-    Champion[] teamTwo,  //List of 5 champion names
+    Champion[] friendlyTeam,  //Top, Jungle, Mid, ADC, Support
+    Champion[] enemyTeam,  //Top, Jungle, Mid, ADC, Support
     Rank rank  //Rank the game is being played in
 }
 ```
