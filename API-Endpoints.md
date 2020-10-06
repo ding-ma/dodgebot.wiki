@@ -4,8 +4,8 @@
 
 ``` 
 Game: {  
-String[] teamOne,  
-String[] teamTwo,  
-String rank  
+    String[] teamOne,  
+    String[] teamTwo,  
+    String rank  
 }
 ```
