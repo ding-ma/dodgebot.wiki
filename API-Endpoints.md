@@ -21,6 +21,7 @@ Enum Champion: {
     riven, rumble, ryze, samira, sejuani, senna, sett, shaco, shen, shyvana, singed, sion, sivir, skarner, sona, soraka, swain, sylas, syndra, 
     tahmkench, taliyah, talon, taric, teemo, thresh, tristana, trundle, tryndamere, twistedfate, twitch, udyr, urgot, varus, vayne, veigar, 
 velkoz, vi, viktor, vladimir, volibear, warwick, wukong, xayah, xerath ,xinzhao, yasuo, yone , yorick ,yuumi, zac, zed, ziggs, zilean, zoe, zyra
+}
 ```
 
 Enum Rank: {  
