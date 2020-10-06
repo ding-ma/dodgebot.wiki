@@ -2,8 +2,8 @@
 |-------------|----------------|--------------------------------|-----------|----------------------|
 | GET         | /predictWinner | Predicts the winner of a match | Game game | Double winPercentage |
 
-`Game: {
-    String[] teamOne,
-    String[] teamTwo,
-    String rank
+`Game: {  
+    String[] teamOne,  
+    String[] teamTwo,  
+    String rank  
 }`
