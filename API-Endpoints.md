@@ -26,6 +26,6 @@ Enum Champion: {
 
 ```
 Enum Rank: {  
-    Iron, Bronze, Silver, Gold, Platinum, Diamond, Challenger
+    Iron, Bronze, Silver, Gold, Platinum, Diamond, Master, Grandmaster, Challenger
 }
 ```
