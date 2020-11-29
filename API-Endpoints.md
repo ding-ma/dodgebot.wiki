@@ -3,10 +3,17 @@
 | GET         | /predictWinner | Predicts the winner of a match | Game game | Double winPercentage |
 
 ``` 
-Game: {  
-    Champion[] friendlyTeam,  //Top, Jungle, Mid, ADC, Support
-    Champion[] enemyTeam,  //Top, Jungle, Mid, ADC, Support
-    Rank rank  //Rank the game is being played in
+Game: {
+    "redTop": championID,
+    "redJungle": championID,
+    "redMid": championID,
+    "redAdc": championID,
+    "redSupport": championID,
+    "blueTop": championID,
+    "blueJungle": championID,
+    "blueMid": championID,
+    "blueAdc": championID,
+    "blueSupport": championID
 }
 ```
 
