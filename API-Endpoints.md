@@ -1,9 +1,9 @@
-| HTTP Method | URI Path       | Description                    | Input     | Output               |
-|-------------|----------------|--------------------------------|-----------|----------------------|
-| GET         | /predictWinner | Predicts the winner of a match | JSON Game | Double winPercentage |
+| HTTP Method | URI Path       | Description                    | Input         | Output               |
+|-------------|----------------|--------------------------------|---------------|----------------------|
+| GET         | /predictWinner | Predicts the winner of a match | JSON Champions| Double winPercentage |
 
 ``` 
-Game: {
+Champions: {
     "redTop": championID,
     "redJungle": championID,
     "redMid": championID,
