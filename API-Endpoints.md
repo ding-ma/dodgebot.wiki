@@ -1,6 +1,6 @@
 | HTTP Method | URI Path       | Description                    | Input     | Output               |
 |-------------|----------------|--------------------------------|-----------|----------------------|
-| GET         | /predictWinner | Predicts the winner of a match | Game game | Double winPercentage |
+| GET         | /predictWinner | Predicts the winner of a match | JSON Game | Double winPercentage |
 
 ``` 
 Game: {
